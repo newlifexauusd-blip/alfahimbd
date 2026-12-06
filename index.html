@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Fahim International</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,600;0,800;1,700;1,800&family=Hind+Siliguri:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&family=Anton&display=swap">
+<style>
+/* VOICE: the company's own letterhead brought to life: confident, maritime, trustworthy
+   IDEA: the Al Fahim letter pad: italic royal-blue name, cyan + blue + black slanted corner stripes, ship logo, vertical company name
+   PICTURE: split-flap export departures board on a charcoal stripe; owner photo pinned in the about section
+   COLOUR and TYPE: royal blue #184a9f, sky cyan #00b4ef, logo navy #124768, charcoal #231f20 on white; Open Sans italic name, Hind Siliguri body, Caveat tagline, Anton vertical
+   LAYOUT: stripe-cornered hero, owner note, two-sided services, checklist, route, goods, why, FAQ, contact, charcoal footer */
+:root,:root[data-theme]{color-scheme:light;--bg:#ffffff;--soft:#eef7fc;--ink:#14243a;--mute:#4d5d70;--blue:#184a9f;--cyan:#00b4ef;--navy:#124768;--mid:#0b5fae;--char:#231f20;--line:#d9e6f0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Open Sans","Hind Siliguri",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .45em;font-weight:800;color:var(--navy)}
+h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px;font-weight:800}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.lead{color:var(--mute);max-width:60ch;font-size:18px;margin:0}
+.bn{font-weight:600;color:var(--cyan);display:block;margin-bottom:6px;font-size:18px}
+.hand{font-family:Caveat,cursive;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:6px;font:700 16px "Open Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.cy{background:var(--cyan);color:#fff}.btn.bl{background:var(--blue);color:#fff}.btn.ln{border-color:currentColor;background:transparent;color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#fff;border-bottom:1px solid var(--line);position:relative}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:3px;background:linear-gradient(90deg,#f6a98b,#f9c98a 25%,#5fb6e6 60%,var(--cyan))}
+.top .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{height:52px;width:auto;display:block}
+.logo span{border-left:2px solid var(--line);padding-left:12px;line-height:1.15}
+.logo b{font:800 italic 19px "Open Sans";color:var(--blue);display:block}
+.logo small{font-size:13px;color:var(--mute)}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto}
+.nav a{flex:none;text-decoration:none;padding:10px 12px;font-weight:600;color:var(--navy);border-radius:6px}
+.nav a:hover{background:var(--soft);color:var(--blue)}
+.top .btn{min-height:42px;padding:0 18px}
+@media(max-width:900px){.nav{order:3;width:100%;margin:0}.top .btn{margin-left:auto}}
+@media(max-width:600px){.top .wrap{gap:6px;padding:8px 14px}.logo img{height:40px}.logo span{display:none}.nav a{padding:8px 10px;font-size:15px}.top .btn{min-height:40px;padding:0 14px;font-size:14px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Al Fahim International home">
+      <img src="logo.png" alt="al-fahim logo" width="552" height="282">
+      <span><b>AL Fahim International</b><small>Export · Import · C&amp;F</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#owner">About</a><a href="#services">Services</a><a href="#checklist">Paper Checklist</a><a href="#route">How We Work</a><a href="#goods">Goods</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn cy" href="#contact">Talk to Us</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:#fff}
+.hero .s{position:absolute;pointer-events:none}
+.s1{left:0;bottom:0;width:min(38vw,420px);height:62%;background:var(--cyan);clip-path:polygon(0 18%,100% 100%,0 100%)}
+.s2{left:0;top:16%;width:70px;height:120px;background:var(--char);clip-path:polygon(0 0,100% 30%,100% 60%,0 30%)}
+.s3{left:0;top:calc(16% + 70px);width:70px;height:120px;background:var(--mid);clip-path:polygon(0 0,100% 30%,100% 60%,0 30%)}
+.s4{right:0;top:0;width:min(40vw,460px);height:110px;background:var(--cyan);clip-path:polygon(18% 0,100% 0,100% 100%)}
+.s5{right:0;bottom:0;width:260px;height:70px;background:var(--char);clip-path:polygon(30% 0,100% 0,100% 100%,55% 100%)}
+.s6{right:150px;bottom:0;width:150px;height:70px;background:var(--mid);clip-path:polygon(25% 0,55% 0,100% 100%,70% 100%)}
+.vert{position:absolute;right:max(1vw,8px);top:130px;writing-mode:vertical-rl;font:72px/1 Anton,sans-serif;color:#c9ced4;letter-spacing:1px;pointer-events:none}
+.hero .wrap{position:relative;padding:clamp(48px,7vw,96px) max(6vw,20px) clamp(80px,9vw,120px);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-right:clamp(20px,9vw,140px)}
+.hero h1{font:800 italic clamp(40px,6vw,68px)/1.02 "Open Sans",sans-serif;color:var(--blue);margin:0}
+.hero .sub{font:600 clamp(18px,2.2vw,24px) "Open Sans";color:#2b3f8f;margin:6px 0 14px}
+.gline{position:relative;height:4px;border-radius:2px;background:linear-gradient(90deg,#f6a98b,#f9c98a 30%,#5fb6e6 70%,var(--cyan));max-width:520px}
+.gline::after{content:"";position:absolute;right:-6px;top:-5px;width:14px;height:14px;border-radius:50%;background:var(--cyan)}
+.tag{font-size:clamp(26px,3vw,34px);color:var(--navy);margin:10px 0 18px}
+.hero p{font-size:18px;color:var(--mute);max-width:48ch;margin:0}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 0}
+@media(max-width:1000px){.vert{display:none}.hero .wrap{padding-right:max(6vw,20px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.s1{height:30%;width:60vw}.s2,.s3{width:36px;height:70px}.s3{top:calc(16% + 42px)}.s4{height:60px}}
+.board{background:linear-gradient(#25292d,#191c1f);border-radius:14px;padding:18px;box-shadow:0 30px 60px -24px rgba(18,71,104,.55),inset 0 0 0 1px rgba(255,255,255,.06);font-family:"JetBrains Mono",monospace;position:relative;border-top:5px solid var(--cyan)}
+.bhead{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--cyan);font-weight:700;padding:0 4px 12px;border-bottom:1px solid #33393e;flex-wrap:wrap}
+.bhead span:last-child{color:#9aa6b0;font-weight:500;font-size:14px}
+.brow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed #30363b}
+.brow:last-child{border-bottom:0}
+.cells{display:flex;gap:2px;flex-wrap:wrap}
+.cells b{display:inline-grid;place-items:center;width:1.18em;height:1.55em;background:linear-gradient(#30363b 50%,#262b2f 50%);color:#f2f5f7;border-radius:3px;font-size:clamp(12px,1.55vw,16px);animation:flip .5s both;animation-delay:calc(var(--d)*35ms)}
+.cells b.s{background:none;width:.5em}
+.dest b{color:#9fdcf7}
+.st{font-size:13px;font-weight:700;padding:5px 9px;border-radius:4px;white-space:nowrap;background:var(--cyan);color:#062033}
+.st.p{background:#203a52;color:#9fdcf7}
+.bnote{color:var(--mute);font-size:13px;margin:10px 4px 0}
+@keyframes flip{from{transform:rotateX(90deg);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:520px){.brow{grid-template-columns:minmax(0,1fr) auto}.brow .dest{grid-column:1;grid-row:2}.brow .st{grid-row:1/3;grid-column:2}}
+</style>
+<section class="hero" id="home">
+  <i class="s s1"></i><i class="s s2"></i><i class="s s3"></i><i class="s s4"></i><i class="s s5"></i><i class="s s6"></i>
+  <div class="vert" aria-hidden="true">AL FAHIM INTERNATIONAL</div>
+  <div class="wrap">
+    <div>
+      <h1>AL Fahim International</h1>
+      <div class="sub">(Export &amp; Import · C&amp;F)</div>
+      <div class="gline"></div>
+      <div class="tag hand">Your Reliable Logistic Partner</div>
+      <p>We trade Bangladeshi goods abroad, bring in goods for local businesses, and clear shipments at Chattogram Custom House and ICDs, all from one office in Agrabad.</p>
+      <div class="cta">
+        <a class="btn bl" href="#checklist">Check your papers</a>
+        <a class="btn ln" style="color:var(--blue)" href="https://wa.me/8801901168860" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+    </div>
+    <div>
+      <div class="board" role="img" aria-label="Departures board showing goods cleared from Chattogram to different countries">
+        <div class="bhead"><span>EXPORT DEPARTURES</span><span>CHATTOGRAM · BD</span></div>
+        <div id="board"></div>
+      </div>
+      <p class="bnote">Illustration of the kinds of shipments we handle.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.owner{background:var(--soft)}
+.owner .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.photo{position:relative;justify-self:center;width:min(100%,320px);background:#fff;padding:10px 10px 46px;border-radius:4px;box-shadow:0 14px 34px -14px rgba(18,71,104,.4);transform:rotate(-2deg);border:1px solid var(--line);margin:0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center 30%}
+.photo figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:var(--navy);font-size:24px}
+.photo::before{content:"";position:absolute;width:70px;height:20px;background:rgba(0,180,239,.45);top:-9px;left:50%;margin-left:-35px;transform:rotate(-3deg)}
+.note{font-size:19px;line-height:1.7}
+.note p{margin:0 0 14px}
+.sign{font-size:40px;color:var(--blue);line-height:1;margin-top:8px}
+.sign small{display:block;font:500 15px "Hind Siliguri";color:var(--mute);margin-top:6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.facts span{border:1px solid var(--line);background:#fff;border-left:4px solid var(--cyan);border-radius:4px;padding:6px 12px;font-size:15px}
+@media(max-width:820px){.owner .wrap{grid-template-columns:1fr;gap:26px}.photo{width:220px;padding:8px 8px 38px}.photo figcaption{font-size:20px;bottom:6px}.note{font-size:17px}}
+</style>
+<section class="band owner" id="owner">
+  <div class="wrap">
+    <figure class="photo">
+      <img src="owner.jpg" alt="Md Al Fahim, owner of Al Fahim International" width="600" height="600">
+      <figcaption class="hand">Md Al Fahim</figcaption>
+    </figure>
+    <div class="note">
+      <span class="bn">মালিকের কথা</span>
+      <h2>A note from the owner</h2>
+      <p>Every shipment that leaves Chattogram carries someone's hard work: a factory's whole month, sometimes a whole season. I started Al Fahim International so that work never sits at the port because of one wrong number on a paper.</p>
+      <p>Come to our office in Agrabad, have a cup of tea, and bring your invoice. We will tell you honestly what is needed and how long it will take.</p>
+      <div class="sign hand">Md Al Fahim<small>Owner, Al Fahim International</small></div>
+      <div class="facts"><span>Export &amp; import registered</span><span>Member, Chittagong Chamber of Commerce &amp; Industry</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:34px}
+.form{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden;box-shadow:0 12px 30px -20px rgba(18,71,104,.35)}
+.form>h3{margin:0;padding:16px 20px;background:var(--blue);color:#fff;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;position:relative}
+.form:last-child>h3{background:var(--navy)}
+.form>h3::after{content:"";position:absolute;right:0;top:0;bottom:0;width:70px;background:var(--cyan);clip-path:polygon(45% 0,100% 0,100% 100%,0 100%)}
+.form>h3 span{font:600 16px "Hind Siliguri";color:#bfe9fb;position:relative;z-index:1;margin-right:50px}
+.box{padding:18px 20px 18px 74px;border-top:1px solid var(--line);position:relative}
+.box:first-of-type{border-top:0}
+.box .no{position:absolute;left:20px;top:18px;width:38px;height:38px;background:var(--soft);color:var(--blue);border-radius:6px;display:grid;place-items:center;font:800 14px "Open Sans"}
+.box h3{margin:0 0 4px;font-size:18px}
+.box p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:860px){.sides{grid-template-columns:1fr}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <span class="bn">আমরা যা করি</span>
+    <h2>Two jobs, done by one team</h2>
+    <p class="lead">Whether you need someone to clear your shipment or someone to handle the trade itself, you deal with the same people from start to finish.</p>
+    <div class="sides">
+      <div class="form"><h3>C&amp;F service <span>ক্লিয়ারিং ও ফরওয়ার্ডিং</span></h3><div id="svcA"></div></div>
+      <div class="form"><h3>Export &amp; import trade <span>আমদানি ও রপ্তানি</span></h3><div id="svcB"></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.chk{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;position:relative;overflow:hidden}
+.chk::before{content:"";position:absolute;right:0;top:0;width:220px;height:100%;background:var(--cyan);opacity:.18;clip-path:polygon(60% 0,100% 0,100% 100%,0 100%)}
+.chk h2{color:#fff}.chk .lead{color:#d3e6f5}.chk .bn{color:#7fd6f7}
+.cgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px;margin-top:30px;align-items:start;position:relative}
+.pick{display:grid;gap:10px}
+.pick button{display:flex;align-items:center;gap:12px;text-align:left;min-height:56px;padding:10px 16px;border-radius:8px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;font:600 17px "Hind Siliguri";cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--cyan);background:rgba(0,180,239,.2)}
+.pick button span{width:34px;height:34px;border-radius:50%;background:var(--cyan);display:grid;place-items:center;flex:none;font:800 14px "Open Sans";color:#062033}
+.list{background:#fff;color:var(--ink);border-radius:10px;padding:22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45)}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.prog .bar{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:0;background:var(--cyan);transition:width .3s}
+.prog b{font:800 22px "Open Sans";white-space:nowrap;color:var(--navy)}
+.list label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:11px 0;border-bottom:1px solid var(--line);cursor:pointer;align-items:start}
+.list input{width:22px;height:22px;accent-color:var(--blue);margin:3px 0 0}
+.list small{display:block;color:var(--mute);font-size:14px}
+.list .tag{font:700 11px "Open Sans";color:var(--mid);margin-left:6px;white-space:nowrap}
+.lact{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.lact .btn{background:var(--blue);color:#fff;min-height:46px}
+.lact .btn.ln{background:transparent;color:var(--ink)}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}.pick{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.pick{grid-template-columns:1fr}}
+</style>
+<section class="band chk" id="checklist">
+  <div class="wrap">
+    <span class="bn">কাগজ ঠিক আছে তো?</span>
+    <h2>Shipment paper checklist</h2>
+    <p class="lead">Pick your shipment and tick the papers you already have. Send the list to us on WhatsApp and we will tell you what is missing.</p>
+    <div class="cgrid">
+      <div class="pick" role="group" aria-label="What is your shipment?" id="pick"></div>
+      <div class="list">
+        <div class="prog"><div class="bar"><i id="pbar"></i></div><b id="pnum">0 / 0</b></div>
+        <div id="items"></div>
+        <div class="lact"><a class="btn" id="sendList" target="_blank" rel="noopener">Send list on WhatsApp</a><button class="btn ln" type="button" id="clr">Clear ticks</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.route .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-bottom:10px}
+.stop{flex:0 0 clamp(220px,24%,300px);scroll-snap-align:start;padding-right:22px;position:relative}
+.stop::before{content:"";position:absolute;top:21px;left:44px;right:0;border-top:3px dashed var(--cyan)}
+.stop:last-child::before{display:none}
+.dot{width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 18px "Open Sans";position:relative;z-index:1;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--blue)}
+.stop:last-child .dot{background:var(--cyan);box-shadow:0 0 0 6px #fff,0 0 0 8px var(--cyan)}
+.stop h3{margin:22px 0 6px}.stop p{margin:0;color:var(--mute);font-size:16px}
+.rnav{display:flex;gap:8px;margin-top:14px}
+.rnav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--blue);background:transparent;color:var(--blue);font:800 18px "Open Sans";cursor:pointer}
+</style>
+<section class="band route" id="route">
+  <div class="wrap">
+    <span class="bn">কিভাবে কাজ করি</span>
+    <h2>From your factory to the vessel</h2>
+    <p class="lead">Six stops. You get a WhatsApp update at every one, so you never have to chase us.</p>
+    <div class="steps" id="steps" tabindex="0" aria-label="Export steps"></div>
+    <div class="rnav"><button type="button" id="prev" aria-label="Previous step">‹</button><button type="button" id="next" aria-label="Next step">›</button></div>
+  </div>
+</section>
+
+<style>
+.goods{background:var(--soft)}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:30px}
+.g{border-radius:10px;padding:20px;background:#fff;border:1px solid var(--line);border-bottom:4px solid var(--cyan)}
+.g svg{width:60px;height:60px;display:block;margin-bottom:12px}
+.g h3{margin:0 0 4px}.g p{margin:0;color:var(--mute);font-size:15px}
+.dests{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px;align-items:center}
+.dests b{font:700 14px "Open Sans";color:var(--navy);margin-right:6px}
+.dests span{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:15px;background:#fff}
+</style>
+<section class="band goods" id="goods">
+  <div class="wrap">
+    <span class="bn">যে পণ্য নিয়ে কাজ করি</span>
+    <h2>Goods we handle every week</h2>
+    <p class="lead">We know the HS codes, papers and depot rules for each of these.</p>
+    <div class="ggrid" id="ggrid"></div>
+    <div class="dests"><b>Shipments go to</b><span>India</span><span>Pakistan</span><span>Sri Lanka</span><span>Malaysia</span><span>UAE</span><span>Hong Kong</span><span>Mexico</span><span>USA</span></div>
+  </div>
+</section>
+
+<style>
+.why .wgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.why ol{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.why li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px}
+.why li i{width:52px;height:52px;border-radius:8px;background:var(--cyan);color:#fff;display:grid;place-items:center;font:800 20px "Open Sans";font-style:normal}
+.why li h3{margin:4px 0 4px}.why li p{margin:0;color:var(--mute)}
+.quote{background:var(--char);color:#fff;border-radius:12px;padding:clamp(24px,4vw,40px);position:relative;overflow:hidden}
+.quote::before{content:"";position:absolute;right:0;top:0;width:120px;height:100%;background:var(--cyan);clip-path:polygon(70% 0,100% 0,100% 100%,30% 100%)}
+.quote::after{content:"";position:absolute;right:70px;top:0;width:90px;height:100%;background:var(--mid);clip-path:polygon(60% 0,85% 0,45% 100%,20% 100%)}
+.quote h3{font-size:clamp(26px,3vw,34px);color:#7fd6f7;position:relative;z-index:1;max-width:80%}
+.quote p{color:#d5dbe0;margin:0 0 18px;position:relative;z-index:1;max-width:80%}
+.quote .btn{position:relative;z-index:1}
+@media(max-width:860px){.why .wgrid{grid-template-columns:1fr}}
+</style>
+<section class="band why" id="why">
+  <div class="wrap wgrid">
+    <div class="quote">
+      <h3>EXP mile na? Bill atke ache?</h3>
+      <p>One wrong number can hold a container for days. Bring the papers to us. We check every invoice, packing list, EXP and HS code before anything goes into ASYCUDA World.</p>
+      <a class="btn cy" href="#contact">Talk to us</a>
+    </div>
+    <div>
+      <span class="bn">কেন আমরা</span>
+      <h2>Why people stay with us</h2>
+      <ol id="whyl"></ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--soft)}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(20px,5vw,64px)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;color:var(--navy)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:800 24px "Open Sans";color:var(--cyan);line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 18px;color:var(--mute)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <div><span class="bn">সাধারণ প্রশ্ন</span><h2>Questions people ask us</h2><p class="lead">Still unsure? Send a WhatsApp message any time.</p></div>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<style>
+.ct{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.ct::before{content:"";position:absolute;left:0;bottom:0;width:260px;height:180px;background:var(--cyan);clip-path:polygon(0 0,100% 100%,0 100%);opacity:.9}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;position:relative}
+.ct h2{color:#fff}.ct h2 em{font-style:normal;color:var(--cyan)}
+.ct p{color:#cfe0ec}
+.info{display:grid;gap:14px;margin-top:22px}
+.info div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+.info b{color:#7fd6f7;font-weight:600}
+.info a{overflow-wrap:anywhere}
+.cf{background:#fff;color:var(--ink);border-radius:10px;padding:24px;display:grid;gap:12px;border-top:5px solid var(--cyan)}
+.cf label{display:grid;gap:4px;font-size:15px;font-weight:600;color:var(--mute)}
+.cf input,.cf textarea{font:16px "Hind Siliguri",sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:6px;min-height:46px;width:100%;background:#fff;color:var(--ink)}
+.cf .btn{background:var(--blue);color:#fff}
+#waLink{display:none;background:#1faa59;color:#fff}
+@media(max-width:860px){.ct .wrap{grid-template-columns:1fr}.ct::before{width:140px;height:100px}}
+</style>
+<section class="band ct" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="bn" style="color:#7fd6f7">চা খেয়ে যান, কথা বলি</span>
+      <h2>Come by the <em>office</em></h2>
+      <p>Send your invoice and packing list, or bring them to Agrabad. We will tell you what is needed and when your goods can move.</p>
+      <div class="info">
+        <div><b>Office</b><span>Blue Sky Building (2nd Floor), Commerce College Road, Agrabad C/A, Chattogram-4100, Bangladesh<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Blue+Sky+Building+Commerce+College+Road+Agrabad+Chattogram" target="_blank" rel="noopener">Open in Google Maps ↗</a></span></div>
+        <div><b>Phone</b><span><a href="tel:+8801901168860">+88 01901-168860</a><br><a href="tel:+8801901168869">+88 01901-168869</a></span></div>
+        <div><b>WhatsApp</b><span><a href="https://wa.me/8801901168860" target="_blank" rel="noopener">+88 01901-168860</a></span></div>
+        <div><b>Email</b><span><a href="mailto:alfahimtradeinternationalbd@gmail.com">alfahimtradeinternationalbd@gmail.com</a></span></div>
+      </div>
+    </div>
+    <form class="cf" id="cf">
+      <h3 style="margin:0">Send us a message</h3>
+      <label>Your name<input id="cn" required autocomplete="name"></label>
+      <label>Company<input id="cc" autocomplete="organization"></label>
+      <label>Export, import or C&amp;F? Which goods?<textarea id="cm" rows="3" required></textarea></label>
+      <button class="btn" type="submit">Prepare WhatsApp message</button>
+      <a class="btn" id="waLink" target="_blank" rel="noopener">Open WhatsApp to send</a>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--char);color:#b8bfc6;padding:40px max(5vw,16px) 96px;font-size:15px;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;right:0;top:0;width:240px;height:8px;background:linear-gradient(90deg,var(--mid) 0 40%,var(--cyan) 40%)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px}
+footer h3{color:#fff;font-size:18px}
+footer .flogo{background:#fff;border-radius:8px;padding:8px 12px;display:inline-block;margin-bottom:10px}
+footer .flogo img{height:44px;width:auto;display:block}
+footer a{display:block;text-decoration:none;padding:4px 0}
+footer a:hover{color:var(--cyan)}
+footer .copy{grid-column:1/-1;border-top:1px solid #3a3637;padding-top:18px;font-size:14px}
+.fab{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#1faa59;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.3);z-index:30;border:3px solid #fff}
+</style>
+<footer>
+  <div class="wrap">
+    <div><span class="flogo"><img src="logo.png" alt="al-fahim logo" width="552" height="282"></span><p>আল ফাহিম ইন্টারন্যাশনাল<br>Export, import and C&amp;F from Agrabad, Chattogram. Your reliable logistic partner.</p></div>
+    <div><h3>On this site</h3><a href="#owner">About us</a><a href="#services">Services</a><a href="#checklist">Paper checklist</a><a href="#faq">FAQ</a></div>
+    <div><h3>Useful links</h3><a href="https://cpa.gov.bd/" target="_blank" rel="noopener">Chittagong Port Authority</a><a href="https://customs.gov.bd/" target="_blank" rel="noopener">Bangladesh Customs</a><a href="https://www.epb.gov.bd/" target="_blank" rel="noopener">Export Promotion Bureau</a><a href="https://www.bb.org.bd/" target="_blank" rel="noopener">Bangladesh Bank</a></div>
+    <div class="copy">© <span id="yr">2026</span> Al Fahim International. All rights reserved.</div>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/8801901168860" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WA='8801901168860';
+
+const rows=[["JUTE YARN","PAKISTAN","CLEARED"],["GARDEN TWINE","SRI LANKA","CLEARED"],["GARMENTS","UAE","CLEARED"],["BISCUITS","USA","LOADING"],["FOOD MIX","MALAYSIA","CLEARED"],["COTTON RAGS","INDIA","CLEARED"]];
+let d=0;const cells=t=>[...t].map(ch=>ch===' '?'<b class="s"></b>':`<b style="--d:${d++}">${esc(ch)}</b>`).join('');
+$('board').innerHTML=rows.map(r=>`<div class="brow"><div class="cells">${cells(r[0])}</div><div class="cells dest">${cells(r[1])}</div><span class="st${r[2]==='CLEARED'?'':' p'}">${r[2]}</span></div>`).join('');
+
+const box=(a,o)=>a.map((s,i)=>`<div class="box"><span class="no">${String(i+o).padStart(2,'0')}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+$('svcA').innerHTML=box([
+ ["Export clearance","Bill of export filed, assessed and released at Custom House and ICD Chattogram."],
+ ["Import clearance","Bill of entry, HS code check, duty payment and release from port or ICD."],
+ ["ASYCUDA World filing","Declarations built carefully from your invoice, packing list and EXP."],
+ ["EXP, LC & bank match","EXP, AD code and LC or contract matched exactly, so the bill goes through."],
+ ["Depot & shipping line","Examination, stuffing, sealing and loading, followed up on the ground."]
+],1);
+$('svcB').innerHTML=box([
+ ["Exporting Bangladeshi goods","We find and ship Bangladeshi products for buyers abroad, with all papers handled."],
+ ["Importing for local businesses","We bring in goods for traders and factories in Bangladesh, from order to delivery."],
+ ["Buyer & supplier contact","We talk to the other side for you: prices, terms, documents and shipping dates."],
+ ["LC & payment papers","Help with LC opening, sales contracts and bank documents through our bank."],
+ ["Door-to-port planning","Transport, depot booking and timing planned so goods are never left waiting."]
+],6);
+
+const L={
+ jute:{n:"Export: jute goods",k:"J",x:[["Commercial invoice","Signed, with value, terms and HS codes",1],["Packing list","Bundles, net and gross weight",1],["EXP form","Issued by your AD bank",1],["LC or sales contract","Number must match the EXP exactly",1],["Phytosanitary certificate","Number goes on the bill",1],["Shipping line booking","Vessel and container booking",1]]},
+ gar:{n:"Export: garments",k:"G",x:[["Commercial invoice","Signed, with value, terms and HS codes",1],["Packing list","Cartons, pieces, net and gross weight",1],["EXP form","Issued by your AD bank",1],["LC or sales contract","Number must match the EXP exactly",1],["UD / UP and bond licence","For bonded factories",0],["Certificate of origin / GSP","If your buyer asks for it",0]]},
+ food:{n:"Export: food & others",k:"F",x:[["Commercial invoice","Signed, with value, terms and HS codes",1],["Packing list","Cartons, net and gross weight",1],["EXP form","Issued by your AD bank",1],["LC or sales contract","Number must match the EXP exactly",1],["Phytosanitary / health certificate","If the buyer's country requires it",0],["Certificate of origin","If your buyer asks for it",0]]},
+ imp:{n:"Import shipment",k:"I",x:[["Commercial invoice","From the supplier",1],["Packing list","Packages and weights",1],["Bill of lading","Original or bank-endorsed copy",1],["LC copy","Opened through your bank",1],["IRC","Import registration certificate",1],["Insurance cover note","Usually required for imports",1],["Special licence / certificate","Only for goods that need one",0]]}
+};
+let cur='jute';const ticks={};
+const render=()=>{ticks[cur]=ticks[cur]||{};
+ $('items').innerHTML=L[cur].x.map((it,i)=>`<label><input type="checkbox" data-i="${i}" ${ticks[cur][i]?'checked':''}><span>${it[0]}${it[2]?'':'<span class="tag">IF NEEDED</span>'}<small>${it[1]}</small></span></label>`).join('');update()};
+const update=()=>{const X=L[cur].x,t=ticks[cur],n=X.filter((_,i)=>t[i]).length;
+ $('pnum').textContent=`${n} / ${X.length}`;$('pbar').style.width=(n/X.length*100)+'%';
+ const have=X.filter((_,i)=>t[i]).map(x=>'✔ '+x[0]),miss=X.filter((_,i)=>!t[i]).map(x=>'✘ '+x[0]);
+ $('sendList').href=`https://wa.me/${WA}?text=`+encodeURIComponent(`Assalamu Alaikum. Shipment: ${L[cur].n}.\nPapers I have:\n${have.join('\n')||'-'}\nNot yet:\n${miss.join('\n')||'-'}`)};
+$('pick').innerHTML=Object.entries(L).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===cur}"><span>${v.k}</span>${v.n}</button>`).join('');
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;document.querySelectorAll('#pick button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('items').addEventListener('change',e=>{const i=e.target.dataset.i;if(i==null)return;ticks[cur][i]=e.target.checked;update()});
+$('clr').addEventListener('click',()=>{ticks[cur]={};render()});
+render();
+
+const steps=[["Send the papers","Invoice, packing list, EXP and LC or contract, on WhatsApp or by hand."],["We check everything","Figures, HS codes, BIN and EXP checked before filing."],["Bill filed","Declaration registered in ASYCUDA World."],["Assessment & exam","Customs assessment; our man attends the examination at the depot."],["Stuffing & sealing","Goods released, stuffed and sealed at the ICD."],["On the vessel","Container loaded and final papers sent to you."]];
+$('steps').innerHTML=steps.map((s,i)=>`<div class="stop"><div class="dot">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const sc=dir=>{const el=$('steps');el.scrollBy({left:dir*el.querySelector('.stop').offsetWidth,behavior:'smooth'})};
+$('prev').addEventListener('click',()=>sc(-1));$('next').addEventListener('click',()=>sc(1));
+$('steps').addEventListener('keydown',e=>{if(e.key==='ArrowRight')sc(1);if(e.key==='ArrowLeft')sc(-1)});
+
+const B='#184a9f',C='#00b4ef';
+const gi={
+ jute:`<rect width="64" height="64" rx="14" fill="${B}"/><g fill="${C}"><ellipse cx="24" cy="34" rx="9" ry="13"/><ellipse cx="40" cy="34" rx="9" ry="13"/></g><path d="M16 30h16M32 30h16M16 38h16M32 38h16" stroke="${B}" stroke-width="2"/>`,
+ gar:`<rect width="64" height="64" rx="14" fill="${B}"/><path d="M24 16l-10 6 4 8 5-3v21h18V27l5 3 4-8-10-6c-1 4-4 6-8 6s-7-2-8-6z" fill="${C}"/>`,
+ food:`<rect width="64" height="64" rx="14" fill="${B}"/><rect x="16" y="20" width="32" height="24" rx="5" fill="${C}"/><g fill="${B}"><circle cx="24" cy="28" r="2"/><circle cx="32" cy="32" r="2"/><circle cx="40" cy="28" r="2"/><circle cx="26" cy="37" r="2"/><circle cx="38" cy="37" r="2"/></g>`,
+ rag:`<rect width="64" height="64" rx="14" fill="${B}"/><rect x="15" y="22" width="34" height="24" rx="3" fill="${C}"/><path d="M15 30h34M15 38h34M24 22v24M40 22v24" stroke="${B}" stroke-width="2"/>`
+};
+const goods=[["Jute yarn & twine","Jute yarn, garden twine and raw jute for India, Pakistan and Sri Lanka.",'jute'],["Readymade garments","Regular and stock-lot garments, bonded and non-bonded.",'gar'],["Food & biscuits","Biscuits, cakes and food mixes for Asia, the Middle East and the USA.",'food'],["Cotton rags","Compressed bales of cotton waste and rags.",'rag']];
+$('ggrid').innerHTML=goods.map(g=>`<div class="g"><svg viewBox="0 0 64 64" aria-hidden="true">${gi[g[2]]}</svg><h3>${g[0]}</h3><p>${g[1]}</p></div>`).join('');
+
+const why=[["We are at the port every day","Our people know Custom House, the ICDs and where bills usually get stuck."],["Checked before it is filed","Every paper is checked line by line, so there are fewer surprises later."],["Simple words, no jargon","First shipment? We explain each paper and step in plain Bangla or English."],["Owner picks up the phone","A small firm, so you talk to the people actually doing your work."]];
+$('whyl').innerHTML=why.map((w,i)=>`<li><i>${i+1}</i><div><h3>${w[0]}</h3><p>${w[1]}</p></div></li>`).join('');
+
+const faq=[["Do you only do C&F, or trading too?","Both. We clear shipments for other exporters and importers, and we also export and import goods ourselves for our buyers."],["What papers do I need to export?","Commercial invoice, packing list, EXP from your AD bank, LC or sales contract, and for some goods a phytosanitary or other certificate. Try the checklist above."],["My EXP does not match. What now?","The LC or contract number, value, BIN or bank branch on the bill must match the EXP exactly. Send us the EXP copy and we will find the difference."],["Can you handle bonded garments?","Yes. We file bonded exports with the correct CPC, bond licence and UD/UP details."],["Can I just send photos of my papers?","Yes. Clear photos or PDFs on WhatsApp are enough to get started."],["Where is your office?","Blue Sky Building (2nd Floor), Commerce College Road, Agrabad C/A, Chattogram. Call before you come and we will be there."]];
+$('faqs').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+
+$('cf').addEventListener('submit',e=>{e.preventDefault();
+ const t=`Assalamu Alaikum, I am ${$('cn').value}${$('cc').value?' from '+$('cc').value:''}. ${$('cm').value}`;
+ $('waLink').href=`https://wa.me/${WA}?text=`+encodeURIComponent(t);$('waLink').style.display='inline-flex';});
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
